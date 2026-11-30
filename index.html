@@ -2,6 +2,7 @@
 <html lang="fr">
 <head>
   <meta charset="UTF-8">
+  <meta name="robots" content="noindex,nofollow">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>Dragon Ball devait s'arrêter à Freezer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -375,12 +376,38 @@
       text-transform: uppercase;
       color: var(--muted);
     }
+
+    /* ── VERSION COMPLÈTE (relecture) ── */
+    .draft-bar{position:sticky;top:0;z-index:50;margin:0 -20px;padding:9px 20px;background:#0a1f4d;color:#ffc531;font-family:'Share Tech Mono',monospace;font-size:11px;letter-spacing:1.2px;text-align:center;border-bottom:2px solid #f5821f}
+    .st{display:inline-block;font-family:'Share Tech Mono',monospace;font-size:10px;letter-spacing:1.4px;text-transform:uppercase;padding:2px 8px;border-radius:2px;margin-right:8px;vertical-align:1px;color:#fff;white-space:nowrap}
+    .st-fait{background:#12357a}.st-interp{background:#b85a0a}.st-hyp{background:#d7261e}.st-conf{background:#5a5348}
+    .method-box,.precision{margin-block:36px;padding:22px 26px;border:1px solid var(--border-s);border-top:4px solid #f5821f;background:var(--bg-alt)}
+    .method-box h3,.precision h3,.vf-h3{font-family:'Oswald',sans-serif;font-size:15px;letter-spacing:2px;text-transform:uppercase;margin:0 0 12px;color:var(--ink)}
+    .method-box ul{margin:0;padding:0;list-style:none}.method-box li{margin:0 0 9px;font-size:16px;line-height:1.55}
+    .precision p{margin:0 0 14px;font-size:17px;max-width:none}.precision p:last-child{margin-bottom:0}
+    .precision a,.vf-note a{color:#12357a;text-decoration:underline}
+    .vf-note{margin-block:26px;padding:16px 20px;border-left:3px solid #12357a;background:var(--bg-alt);font-size:16px;line-height:1.6}
+    .vf-note p{margin:0 0 10px;max-width:none}.vf-note p:last-child{margin:0}
+    .vf-fig{margin-block:36px;border:2px solid var(--border-s);background:var(--bg-panel)}
+    .vf-scroll{overflow-x:auto}.vf-fig svg{display:block;width:100%;min-width:660px;height:auto}
+    .vf-fig figcaption{padding:9px 14px;border-top:1px solid var(--border);font-family:'Share Tech Mono',monospace;font-size:10.5px;letter-spacing:.8px;color:var(--muted);line-height:1.55}
+    .hyp-grid{display:grid;gap:14px;margin-block:28px}
+    @media(min-width:760px){.hyp-grid{grid-template-columns:repeat(3,1fr)}}
+    .hyp{padding:16px 18px;border:1px solid var(--border-s);background:var(--bg-alt);font-size:15.5px;line-height:1.55}
+    .hyp b{display:block;font-family:'Oswald',sans-serif;letter-spacing:1px;text-transform:uppercase;font-size:14px;margin-bottom:6px}
+    .hyp.on{border-color:#f5821f;border-width:2px}
+    .recap{width:100%;border-collapse:collapse;margin-block:30px;font-size:14.5px;line-height:1.5}
+    .recap th{font-family:'Oswald',sans-serif;letter-spacing:1px;text-transform:uppercase;font-size:12px;text-align:left;background:#0a1f4d;color:#ffc531;padding:8px 10px}
+    .recap td{padding:9px 10px;border-bottom:1px solid var(--border);vertical-align:top}
+    @media(max-width:700px){.recap thead{display:none}.recap tr{display:block;margin-bottom:14px;border:1px solid var(--border-s)}.recap td{display:block;border:0;padding:6px 10px}.recap td::before{content:attr(data-h);display:block;font-family:'Share Tech Mono',monospace;font-size:10px;letter-spacing:1.2px;text-transform:uppercase;color:var(--muted)}}
+    .slot-note{display:block;margin-top:6px;font-size:10px;letter-spacing:1px;opacity:.85}
   </style>
 <script src="/assets/site-nav.js?v=10" defer></script>
 <script data-goatcounter="https://dragonballogy.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
 
+  <div class="draft-bar">VERSION COMPLÈTE POUR RELECTURE — NON VALIDÉE — NE PAS DIFFUSER</div>
   <!-- TOPBAR -->
   <header class="topbar">
     <a class="topbar-site" href="/">Dragonballogie</a>
@@ -406,6 +433,21 @@
       <span class="thesis-label">Thèse</span>
       <p>Dragon Ball Z, tel qu'on le connaît, devait s'arrêter à la saga Freezer. Ce n'est pas une impression — c'est ce que le manga dit quand on l'analyse structurellement. La suite — aussi réussie soit-elle par moments — est un rattrapage, construit après le fait.</p>
     </div>
+    <div class="method-box">
+      <h3>Comment lire cette page</h3>
+      <ul>
+        <li><span class="st st-fait">Fait observable</span> ce que les planches montrent ou disent, sans interprétation.</li>
+        <li><span class="st st-interp">Interprétation</span> la façon dont nous lisons ce fait : elle se discute à partir des planches.</li>
+        <li><span class="st st-hyp">Hypothèse sur l’intention</span> ce que Toriyama aurait voulu ou prévu : jamais démontré par les planches seules.</li>
+      </ul>
+    </div>
+
+    <div class="precision">
+      <h3>Une précision avant de commencer</h3>
+      <p><strong>Préparer une fin n’est pas l’avoir décidée dès le début.</strong> Que Toriyama ait préparé, vers la fin de l’arc Namek, les conditions d’une conclusion ne signifie pas qu’il l’avait envisagée dès l’ouverture de cet arc. La première affirmation se lit dans les planches ; la seconde ne peut pas s’y démontrer. Cette page défend la première et traite la seconde comme une hypothèse.</p>
+      <p>Nous ne disposons ici d’aucune source sur d’éventuelles discussions éditoriales : nous ne les tenons pas pour établies et ne bâtissons rien dessus. Pour mémoire, l’intention de l’auteur relève du <a href="/Les-3-cercles-de-lectures/article-3cercles_7.html#deuxieme-niveau">deuxième cercle de lecture</a> ; les contraintes économiques ou éditoriales, du <a href="/Les-3-cercles-de-lectures/article-3cercles_7.html#troisieme-niveau">troisième</a>.</p>
+    </div>
+
 
     <!-- ══ SECTION I ══ -->
     <section class="section">
@@ -434,10 +476,15 @@
       </div>
 
       <div class="callout">
-        <p>Pourquoi éliminer la Z-team aussi tôt, aussi proprement ? Parce que <strong>seuls les Saiyans peuvent évoluer à l'infini</strong>. Si Toriyama avait prévu une longue continuation, il aurait gardé ces personnages en jeu. Il ne l'a pas fait. Il a nettoyé le tableau.</p>
+        <p><span class="st st-interp">Interprétation</span>Pourquoi éliminer la Z-team aussi tôt, aussi proprement ? Parce que <strong>seuls les Saiyans peuvent évoluer à l'infini</strong>. Si Toriyama avait prévu une longue continuation, il aurait gardé ces personnages en jeu. Il ne l'a pas fait. Il a nettoyé le tableau.</p>
       </div>
 
       <p>Tenshinhan qui s'épuise jusqu'à la mort pour bloquer Nappa. Chaozu qui se sacrifie inutilement. Piccolo qui meurt pour protéger un enfant. Ce ne sont pas des morts de passage — ce sont des adieux. Toriyama leur offre une sortie digne parce qu'il sait qu'ils ne reviendront plus jamais au premier plan.</p>
+    
+      <h3 class="vf-h3">Dès l’arc Saiyan, la Terre est déjà trop petite</h3>
+      <p><span class="st st-fait">Fait observable</span>Dès cet arc, un combattant situé à 18 000 unités menace de réduire la Terre en cendres (la planche figure dans la section V, avec le Galick Gun de Vegeta contre Goku).</p>
+      <p><span class="st st-interp">Interprétation</span>La Terre cesse d’être un cadre capable d’encaisser des combats à l’échelle croissante. Chaque palier de puissance atteint ensuite aggrave le problème que le précédent posait déjà : les limites terrestres sont dépassées <em>avant</em> Namek, non à cause de Namek.</p>
+      <p><span class="st st-hyp">Hypothèse sur l’intention</span>On peut se demander si l’auteur mesurait déjà ce que ce seuil impliquerait pour la suite. Les planches ne permettent pas d’en décider.</p>
     </section>
 
     <!-- ══ SECTION II ══ -->
@@ -455,7 +502,7 @@
       <p>Les trois soleils ne sont pas un choix esthétique. Toriyama pose une planète radicalement étrangère parce qu'il sait que l'échelle de puissance qu'il va déployer est incompatible avec la Terre comme terrain de jeu. Il l'a lui-même établi : Vegeta à 18 000 unités de combat pouvait détruire la Terre. Des guerriers à 1 million, à 120 millions — la Terre ne tient pas.</p>
 
       <div class="callout">
-        <p>En déplaçant l'histoire sur Namek, Toriyama <strong>scelle le destin narratif de la Terre</strong>. Il ne peut plus y revenir avec les mêmes personnages sans que tout devienne absurde. Il le sait. C'est délibéré.</p>
+        <p><span class="st st-interp">Interprétation</span>En déplaçant l'histoire sur Namek, Toriyama <strong>scelle le destin narratif de la Terre</strong>. Il ne peut plus y revenir avec les mêmes personnages sans que tout devienne absurde. Il le sait. C'est délibéré.</p>
       </div>
 
       <p>À cela s'ajoute un indice de mécanique narrative : l'introduction du <strong>Zenkai</strong>.</p>
@@ -470,9 +517,14 @@
       <div class="evidence">
         <div class="ev-bullet">→</div>
         <div class="ev-body">
-          <strong>Le signal</strong>
+          <span class="st st-hyp">Hypothèse sur l’intention</span><strong>Le signal</strong>
           Un auteur qui lâche son système de progression en cours de récit, c'est un auteur qui sait qu'il n'en aura plus besoin longtemps. Il n'a plus à le tenir cohérent parce que l'histoire se dirige vers sa conclusion.
         </div>
+      </div>
+    
+      <div class="vf-note">
+        <p><span class="st st-fait">Fait observable</span>Les affrontements décisifs de la saga se déroulent sur Namek, et non sur Terre.</p>
+        <p><span class="st st-interp">Interprétation</span>Namek est le seul endroit où la montée en puissance peut se poursuivre sans que la Terre n’en fasse les frais : le déplacement est une <strong>nécessité narrative</strong>, pas seulement un changement de décor.</p>
       </div>
     </section>
 
@@ -499,11 +551,84 @@
       <p>Ce n'est pas un arc de personnage inachevé. C'est une clôture narrative délibérée. Goku a accompli sa destinée de Saiyan légendaire. Il n'a plus rien à prouver sur Terre. Le laisser partir dans cet entre-deux est une manière de conclure sans fermer violemment la porte — mais c'est une conclusion.</p>
 
       <p>À ce moment précis dans le manga, tout peut s'arrêter. Et structurellement, tout devrait.</p>
+    
+      <h3 class="vf-h3">La destruction de Namek et la disparition apparente de Goku</h3>
+      <p><span class="st st-fait">Fait observable</span>Namek est détruite, et Goku semble disparaître avec elle ; formulation de travail, à confirmer sur planche.</p>
+      <div class="manga-panel">
+        <div class="manga-placeholder"><span>Planches de l’explosion de Namek et de la disparition apparente de Goku<i class="slot-note">emplacement réservé — planches à fournir</i></span></div>
+        <div class="manga-caption">À fournir : références (chapitre, page, édition) à renseigner après vérification.</div>
+      </div>
+      <p><span class="st st-interp">Interprétation</span>Le décor de l’accomplissement est détruit à l’instant même où l’accomplissement a lieu : l’arc ne laisse rien derrière lui, et son héros a quitté la scène. Reste à savoir ce que l’on fait d’un récit dont le lieu et le héros ont disparu.</p>
     </section>
 
-    <!-- ══ SECTION IV ══ -->
-    <section class="section">
+    
+    <!-- ══ SECTION IV (nouvelle) ══ -->
+    <section class="section" id="preparer">
       <span class="section-number">IV</span>
+      <h2 class="section-title">Préparer une fin n’est pas l’avoir décidée</h2>
+
+      <p>Les trois premières sections empilent des conditions. Prises une à une, aucune ne suffit : un auteur peut tuer des personnages, déplacer un récit ou accomplir une légende sans songer à conclure. C’est leur <strong>convergence</strong> au même endroit du récit qui fait question.</p>
+
+      <figure class="vf-fig">
+        <div class="vf-scroll"><svg viewBox="0 0 800 300" role="img" aria-labelledby="tl-t tl-d" xmlns="http://www.w3.org/2000/svg">
+          <title id="tl-t">Chronologie des conditions préparées, de l’arc Saiyan à la fin de l’arc Namek</title>
+          <desc id="tl-d">Six jalons alignés ; une accolade pleine sous les derniers jalons montre la préparation observable, une accolade pointillée au-dessus signale que l’intention dès le début de l’arc Namek n’est pas démontrée.</desc>
+          <rect width="800" height="300" fill="none"/>
+          <line x1="50" y1="150" x2="750" y2="150" stroke="currentColor" stroke-width="3" opacity=".55"/>
+          <g font-family="Oswald,sans-serif" font-size="13" text-anchor="middle" fill="currentColor">
+            <g><circle cx="90" cy="150" r="9" fill="#12357a"/><text x="90" y="124">Promesse</text><text x="90" y="110" font-size="11" opacity=".7">1</text><text x="90" y="182" font-size="11">Super Saiyan</text><text x="90" y="197" font-size="11">évoqués</text></g>
+            <g><circle cx="210" cy="150" r="9" fill="#12357a"/><text x="210" y="124">Z-Team</text><text x="210" y="110" font-size="11" opacity=".7">2</text><text x="210" y="182" font-size="11">décimée</text></g>
+            <g><circle cx="330" cy="150" r="9" fill="#12357a"/><text x="330" y="124">Limites</text><text x="330" y="110" font-size="11" opacity=".7">3</text><text x="330" y="182" font-size="11">terrestres</text><text x="330" y="197" font-size="11">dépassées</text></g>
+            <g><circle cx="450" cy="150" r="9" fill="#f5821f"/><text x="450" y="124">Namek</text><text x="450" y="110" font-size="11" opacity=".7">4</text><text x="450" y="182" font-size="11">lieu des</text><text x="450" y="197" font-size="11">affrontements</text></g>
+            <g><circle cx="570" cy="150" r="9" fill="#f5821f"/><text x="570" y="124">Légende</text><text x="570" y="110" font-size="11" opacity=".7">5</text><text x="570" y="182" font-size="11">accomplie</text></g>
+            <g><circle cx="690" cy="150" r="9" fill="#d7261e"/><text x="690" y="124">Namek détruite</text><text x="690" y="110" font-size="11" opacity=".7">6</text><text x="690" y="182" font-size="11">Goku disparu</text><text x="690" y="197" font-size="11">(apparent)</text></g>
+          </g>
+          <path d="M430 232 Q430 248 446 248 L694 248 Q710 248 710 232" fill="none" stroke="#12357a" stroke-width="3"/>
+          <text x="570" y="274" text-anchor="middle" font-family="Oswald,sans-serif" font-size="13" fill="currentColor">Préparation observable : fin de l’arc Namek</text>
+          <path d="M70 62 Q70 46 86 46 L694 46 Q710 46 710 62" fill="none" stroke="#d7261e" stroke-width="2.5" stroke-dasharray="7 6"/>
+          <text x="400" y="32" text-anchor="middle" font-family="Oswald,sans-serif" font-size="13" fill="currentColor">Intention dès le début de l’arc : non démontrée par les planches</text>
+        </svg></div>
+        <figcaption>Schéma qualitatif des six conditions et de leur statut. Les jalons 1 à 3 appartiennent à l’arc Saiyan ; ils ne sont pas à l’échelle.</figcaption>
+      </figure>
+
+      <h3 class="vf-h3">Les indices proches de la fin de l’arc</h3>
+
+      <p><span class="st st-fait">Fait observable · à confirmer sur planche</span>Des capsules du commando Ginyu se trouvent près du vaisseau de Freezer.</p>
+      <div class="manga-panel">
+        <div class="manga-placeholder"><span>Capsules du commando Ginyu près du vaisseau de Freezer<i class="slot-note">emplacement réservé — planche à fournir ou à retrouver dans la banque</i></span></div>
+        <div class="manga-caption">À fournir : références (chapitre, page, édition) à renseigner après vérification. Sur le commando lui-même : <a href="/Article-Commando-Ginyu/">Le commando Ginyu</a>.</div>
+      </div>
+      <p><span class="st st-interp">Interprétation</span>Leur présence à cet endroit, à ce moment, pourrait relever de la préparation que nous décrivons. La fonction exacte de ces capsules dans le récit reste à établir planche en main ; nous ne la présumons pas.</p>
+
+      <div class="manga-panel">
+        <div class="manga-placeholder"><span>Case de Kaio évoquant la racine du mal<i class="slot-note">emplacement réservé — case à fournir ultérieurement (Mihawkis)</i></span></div>
+        <div class="manga-caption">La lecture de cette case sera rédigée une fois la planche sous les yeux ; aucune interprétation n’est avancée d’ici là.</div>
+      </div>
+
+      <h3 class="vf-h3">Trois lectures possibles de ce que l’auteur avait en tête</h3>
+      <div class="hyp-grid">
+        <div class="hyp"><b>1 · Dès l’ouverture de l’arc</b><span class="st st-hyp">Hypothèse</span>La fin à Namek serait envisagée avant ou dès l’arrivée sur la planète. Possible ; rien dans les planches ne l’établit.</div>
+        <div class="hyp on"><b>2 · Préparée en cours d’arc</b><span class="st st-hyp">Hypothèse</span>Les conditions s’accumulent, puis une conclusion est envisagée vers la fin de l’arc. Compatible avec les indices : c’est notre lecture de travail.</div>
+        <div class="hyp"><b>3 · Aucune fin envisagée</b><span class="st st-hyp">Hypothèse</span>Simple escalade ordinaire d’un récit qui continue. Possible ; elle rend moins bien compte de la convergence des six conditions.</div>
+      </div>
+      <p>Seule la deuxième lecture est celle que cette page soutient, et seulement comme hypothèse. Nous n’affirmons pas que Toriyama ait décidé quoi que ce soit avant la fin de l’arc : nous disons que le récit y rassemble les conditions d’une conclusion.</p>
+
+      <table class="recap">
+        <thead><tr><th>Condition</th><th>Fait observable</th><th>Lecture</th></tr></thead>
+        <tbody>
+          <tr><td data-h="Condition">Z-Team décimée</td><td data-h="Fait observable">Yamcha, Tenshinhan, Chaozu et Piccolo meurent au cours de l’arc Saiyan.</td><td data-h="Lecture">Interprétation : le tableau est nettoyé ; seuls les Saiyans peuvent progresser sans limite.</td></tr>
+          <tr><td data-h="Condition">Limites terrestres dépassées</td><td data-h="Fait observable">À 18 000 unités, Vegeta menace de réduire la Terre en cendres.</td><td data-h="Lecture">Interprétation : la Terre ne peut plus accueillir l’escalade.</td></tr>
+          <tr><td data-h="Condition">Namek, lieu des affrontements</td><td data-h="Fait observable">L’arc se déplace sur une planète à trois soleils.</td><td data-h="Lecture">Interprétation : déplacement nécessaire, pas décoratif.</td></tr>
+          <tr><td data-h="Condition">Légende du Super Saiyan</td><td data-h="Fait observable">Évoquée par Vegeta et Nappa à l’arc Saiyan, accomplie par Goku face à Freezer.</td><td data-h="Lecture">Interprétation : promesse tenue, apothéose.</td></tr>
+          <tr><td data-h="Condition">Namek détruite, Goku disparu</td><td data-h="Fait observable">Namek est détruite ; Goku semble disparaître avec elle (à confirmer).</td><td data-h="Lecture">Interprétation : le décor de l’accomplissement est supprimé.</td></tr>
+          <tr><td data-h="Condition">Retour sur Terre</td><td data-h="Fait observable">Trunks élimine Freezer et Cold sur Terre sans que le lieu ne porte de trace.</td><td data-h="Lecture">Hypothèse : le retour n’a pas été préparé dans l’échelle de puissance.</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- ══ SECTION V (ex-IV) ══ -->
+    <section class="section">
+      <span class="section-number">V</span>
       <h2 class="section-title">Le retour sur Terre, trahi par la mise en scène</h2>
 
       <p>Mais on revient. Et là, quelque chose cloche immédiatement.</p>
@@ -525,20 +650,46 @@
       </div>
 
       <div class="callout">
-        <p>Trunks est à un niveau largement supérieur à Goku Super Saiyan contre Freezer. Freezer à pleine puissance était à 120 millions d'unités. Vegeta à 18 000 pouvait <em>détruire la Terre</em>. <strong>Comment la Terre survit-elle à des combattants de cette magnitude sans une égratignure ?</strong></p>
+        <p><span class="st st-fait">Fait observable</span>Trunks est à un niveau largement supérieur à Goku Super Saiyan contre Freezer. Freezer à pleine puissance était à 120 millions d'unités. Vegeta à 18 000 pouvait <em>détruire la Terre</em>. <strong>Comment la Terre survit-elle à des combattants de cette magnitude sans une égratignure ?</strong></p>
       </div>
 
-      <p>La réponse honnête : parce que Toriyama n'avait pas prévu ce retour. Il n'avait pas pensé à recalibrer les niveaux de puissance en conséquence, parce qu'il n'avait jamais imaginé avoir à le faire.</p>
+      <p><span class="st st-hyp">Hypothèse sur l’intention</span>La réponse honnête : parce que Toriyama n'avait pas prévu ce retour. Il n'avait pas pensé à recalibrer les niveaux de puissance en conséquence, parce qu'il n'avait jamais imaginé avoir à le faire.</p>
 
       <div class="evidence">
         <div class="ev-bullet">→</div>
         <div class="ev-body">
-          <strong>Le raisonnement inverse</strong>
+          <span class="st st-hyp">Hypothèse sur l’intention</span><strong>Le raisonnement inverse</strong>
           Un auteur qui planifie un retour sur Terre dans un récit de puissance escaladée gère son échelle en amont. Il laisse de la marge, ajuste les seuils, prépare le décor. Toriyama n'a fait rien de tout cela. Il avait verrouillé ses niveaux pour un récit conçu pour se terminer — sans retour prévu.
         </div>
       </div>
 
       <p>L'incohérence de la scène Trunks n'est pas un oubli de détail. C'est une <strong>cicatrice narrative</strong> — la trace visible d'un changement de cap, d'un auteur qui improvise un retour dans un monde qu'il avait conçu pour être laissé derrière.</p>
+    </section>
+
+    
+    <!-- ══ SECTION VI (nouvelle) ══ -->
+    <section class="section" id="transitions">
+      <span class="section-number">VI</span>
+      <h2 class="section-title">Deux transitions, deux fluidités</h2>
+
+      <p>Un indice de plus se lit dans la manière dont le récit <em>passe</em> d’un arc au suivant. Comparons le passage Saiyans → Namek et le passage Namek → Cyborgs, au sens de la <a href="/Article-Lecture-Fluide/">lecture fluide</a> : le récit fournit-il au lecteur ce dont il a besoin pour entrer dans l’arc qui s’ouvre ?</p>
+
+      <h3 class="vf-h3">Saiyans → Namek</h3>
+      <div class="manga-panel">
+        <img src="/Article-Lecture-Fluide/images/lf-08.webp" alt="Le vaisseau de Bulma, Krilin et Gohan en route vers Namek, avec le récitatif qui annonce la destination" loading="lazy" width="792" height="719">
+        <div class="manga-caption">Le récitatif annonce la destination et sa raison dans la même case. Extrait de Dragon Ball d’Akira Toriyama (© Toriyama / Shūeisha), édition colorisée, reproduit pour l’analyse.</div>
+      </div>
+      <p><span class="st st-fait">Fait observable</span>La case annonce que Bulma, Krilin et Gohan partent pour Namek, et dit pourquoi : la recherche de nouvelles Dragon Balls.</p>
+      <p><span class="st st-interp">Interprétation</span>Le nouvel arc se déduit de ce qui précède : le lecteur n’a besoin d’aucune information extérieure pour comprendre où l’on va ni pourquoi. La continuité paraît <strong>organique</strong>.</p>
+
+      <h3 class="vf-h3">Namek → Cyborgs</h3>
+      <div class="manga-panel">
+        <img src="/Article-Lecture-Fluide/images/lf-14.webp" alt="Trunks explique à Goku la menace des cyborgs C-19 et C-20" loading="lazy" width="790" height="843">
+        <div class="manga-caption">Trunks présente la menace des cyborgs à Goku. Extrait de Dragon Ball d’Akira Toriyama (© Toriyama / Shūeisha), édition colorisée, reproduit pour l’analyse.</div>
+      </div>
+      <p><span class="st st-fait">Fait observable</span>La nouvelle menace est présentée dans un dialogue explicatif : un visiteur venu d’un autre temps expose à Goku la nature et le danger des cyborgs.</p>
+      <p><span class="st st-interp">Interprétation</span>Ici, l’arc suivant ne naît pas des conséquences de l’arc précédent : il est introduit par l’extérieur et par l’exposé. La transition demande davantage d’explications au récit.</p>
+      <p><span class="st st-hyp">Hypothèse sur l’intention</span>Cette différence pourrait trahir une <strong>réorientation en cours de rédaction</strong>. Elle ne le démontre pas : un auteur peut aussi choisir d’introduire un nouvel arc par un bouleversement venu du dehors. Une telle réorientation ne ferait d’ailleurs pas un <a href="/Article-Retcon/article-retcon.html">retcon</a> : elle ne réécrit rien d’antérieur, elle change de direction.</p>
     </section>
 
     <!-- CONCLUSION -->
@@ -549,12 +700,15 @@
       <p>La question, c'est : est-ce que c'était prévu ? Et la réponse structurelle est non.</p>
       <p>Toriyama a construit un arc narratif cohérent avec une fin programmée à la saga Freezer. Quand le succès commercial a rendu cette fin impossible, il a produit une continuation — parfois brillante, souvent inventive, mais structurellement étrangère au projet initial. Cell, Buu, les nouveaux niveaux de transformation : ce sont des solutions à des problèmes que la fin prévue n'aurait jamais posés.</p>
       <p>Lire Dragon Ball comme un récit conçu en un seul bloc cohérent, c'est ignorer ce que le manga dit sur lui-même quand on le lit bien. La saga Freezer est le point de fuite de toute la construction narrative. Ce qui vient après est réel — mais ce n'était pas là depuis le début.</p>
+      <p>Il faut toutefois nuancer. Ce que nous avons appelé « fin prévue » désigne, après examen, une <strong>fin préparée</strong> : les planches montrent un auteur qui rassemble, vers la fin de l’arc Namek, les conditions d’une conclusion ; elles ne montrent pas à quel moment il l’a envisagée.</p>
+      <p>Le paradoxe est là. Les difficultés structurelles rencontrées <em>après</em> Namek — une Terre trop petite pour les nouveaux niveaux, un Super Saiyan déjà accompli, un héros et un décor disparus — ne sont pas des accidents extérieurs à la construction. Elles résultent peut-être précisément de la manière dont Toriyama avait <em>préparé son récit pour qu’il s’y termine</em> : il avait lui-même créé les obstacles à sa propre continuation.</p>
+
     </div>
 
   </main>
 
   <!-- cursus-liens -->
-<aside class="cl-liens" aria-labelledby="cl-t"><style>.cl-liens{box-sizing:border-box;width:calc(100% - 32px);max-width:760px;margin:48px auto 8px;padding:22px 24px;background:#fffdf8;color:#1a1610;border:1px solid #d8cfc0;border-left:5px solid #b8860b;border-radius:10px;font-family:'Source Serif 4',Georgia,serif;font-size:16px;line-height:1.55;text-align:left}.cl-liens *{box-sizing:border-box}.cl-liens .cl-k{display:block;font:11px/1.4 'Share Tech Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:#8b2020;margin:0 0 4px}.cl-liens h2{font:600 22px/1.2 'Oswald',Arial,sans-serif;margin:0 0 6px;color:#1a1610;border:0;padding:0;text-transform:none;letter-spacing:0}.cl-liens p{margin:0 0 10px;color:#4a4036;font-size:15px}.cl-liens h3{font:600 12px/1.3 'Share Tech Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:#6b5f52;margin:14px 0 6px;border:0;padding:0}.cl-liens ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}.cl-liens li{margin:0;padding:0}.cl-liens a{display:block;text-decoration:none;background:#f6efdf;border:1px solid #e3d9c4;border-radius:8px;padding:10px 12px;color:#1a1610}.cl-liens a:hover,.cl-liens a:focus-visible{border-color:#b8860b;background:#f3e8cf}.cl-liens a b{display:block;font:600 16px/1.3 'Oswald',Arial,sans-serif;color:#8b2020}.cl-liens a span{display:block;font-size:14px;color:#4a4036;margin-top:2px}</style><span class="cl-k">Le cursus Dragonballogie</span><h2 id="cl-t">Pour aller plus loin</h2><p>La saga Freezer comme point de fuite : la suite du fil rouge du Super Saiyan, vue sous l’angle des paliers de puissance.</p><h3>Croiser les outils d’analyse</h3><ul><li><a href="/Article-Super-Saiyan/"><b>Super Saiyan : de la légende aux paliers de puissance</b><span>Comment la transformation devient un système de paliers, jusqu’aux « soldes » de l’arc Buu.</span></a></li></ul></aside>
+<aside class="cl-liens" aria-labelledby="cl-t"><style>.cl-liens{box-sizing:border-box;width:calc(100% - 32px);max-width:760px;margin:48px auto 8px;padding:22px 24px;background:#fffdf8;color:#1a1610;border:1px solid #d8cfc0;border-left:5px solid #b8860b;border-radius:10px;font-family:'Source Serif 4',Georgia,serif;font-size:16px;line-height:1.55;text-align:left}.cl-liens *{box-sizing:border-box}.cl-liens .cl-k{display:block;font:11px/1.4 'Share Tech Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:#8b2020;margin:0 0 4px}.cl-liens h2{font:600 22px/1.2 'Oswald',Arial,sans-serif;margin:0 0 6px;color:#1a1610;border:0;padding:0;text-transform:none;letter-spacing:0}.cl-liens p{margin:0 0 10px;color:#4a4036;font-size:15px}.cl-liens h3{font:600 12px/1.3 'Share Tech Mono',monospace;letter-spacing:.12em;text-transform:uppercase;color:#6b5f52;margin:14px 0 6px;border:0;padding:0}.cl-liens ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}.cl-liens li{margin:0;padding:0}.cl-liens a{display:block;text-decoration:none;background:#f6efdf;border:1px solid #e3d9c4;border-radius:8px;padding:10px 12px;color:#1a1610}.cl-liens a:hover,.cl-liens a:focus-visible{border-color:#b8860b;background:#f3e8cf}.cl-liens a b{display:block;font:600 16px/1.3 'Oswald',Arial,sans-serif;color:#8b2020}.cl-liens a span{display:block;font-size:14px;color:#4a4036;margin-top:2px}</style><span class="cl-k">Le cursus Dragonballogie</span><h2 id="cl-t">Pour aller plus loin</h2><p>La saga Freezer comme point de fuite : la suite du fil rouge du Super Saiyan, vue sous l’angle des paliers de puissance.</p><h3>Croiser les outils d’analyse</h3><ul><li><a href="/Les-3-cercles-de-lectures/article-3cercles_7.html"><b>Les 3 cercles de lecture</b><span>Distinguer cohérence interne, intention de l’auteur et contraintes extérieures.</span></a></li><li><a href="/Article-Lecture-Fluide/"><b>Dragon Ball, une lecture fluide et émotionnelle</b><span>Ce que le récit fournit au lecteur à l’entrée de chaque arc.</span></a></li><li><a href="/Article-Commando-Ginyu/"><b>Le commando Ginyu : de la singularité au nerf magique</b><span>Un autre épisode de l’arc Freezer lu à la lumière des règles établies.</span></a></li><li><a href="/Article-Super-Saiyan/"><b>Super Saiyan : de la légende aux paliers de puissance</b><span>Comment la transformation devient un système de paliers, jusqu’aux « soldes » de l’arc Buu.</span></a></li></ul></aside>
 <!-- cta-discord -->
 <section class="dbz-cta">
 <style>.dbz-cta{box-sizing:border-box;width:calc(100% - 32px);max-width:760px;margin:56px auto 40px;padding:26px 24px;border-radius:16px;background:linear-gradient(160deg,#12357a,#0a1f4d);color:#fff;text-align:center;font-family:'Source Serif 4',Georgia,serif;box-shadow:0 12px 30px rgba(10,31,77,.25);border-bottom:4px solid #f5821f}.dbz-cta h3{font-family:'Oswald',sans-serif;font-size:24px;line-height:1.2;margin:0 0 8px;color:#ffc531;border:0}.dbz-cta p{margin:0 auto 18px;max-width:52ch;color:#dbe4ff;font-size:16px;line-height:1.55}.dbz-cta a.dbz-btn{display:inline-block;padding:11px 24px;border-radius:999px;background:#5865F2;color:#fff;text-decoration:none;font-family:'Oswald',sans-serif;font-weight:600;letter-spacing:.02em}.dbz-cta a.dbz-btn:hover{background:#f5821f;color:#fff}</style>
